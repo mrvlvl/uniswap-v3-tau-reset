@@ -1,0 +1,38 @@
+.DS_Store
+.venv/
+__pycache__/
+data/raw/
+data/processed/
+experiments/results/ethereum/*.csv.gz
+experiments/results/ethereum/.*.partial
+
+# Local configuration and credentials
+.env
+*.env
+.env.*
+!.env.example
+*.pem
+*.key
+.codex/
+AGENTS.md
+PLANS.md
+STATUS.md
+
+# Original course materials and third-party documents stay local
+specification/
+references/**/*.pdf
+docs/decisions.md
+report/whitepaper_plan.md
+
+# Local build products and preliminary report layouts
+*.py[cod]
+.pytest_cache/
+*.aux
+*.out
+*.log
+*.synctex.gz
+report/figures/*.pdf
+report/figures/*_rows.tex
+report/preview/candidate-panels.png
+output/whitepaper-handoff.zip
+output/pdf/tau-reset-whitepaper-ru.pdf

@@ -1,0 +1,40 @@
+{
+  "commit": "69a5b753cb5c36cdb3a71807e27172a3b03b0608",
+  "sha256": {
+    "swaps": "cd997cb656ac642936584df7932089cd7db6f42129b38d7b788d044c25e5f048",
+    "fits": "601a30da053cff7e5bd42fdd9c35b0d912af2755206a03467cedd3e293cd004b",
+    "export": "54b28626aedd6f43af30ec00064fbd94d0f1c64e12ed3fbb43c3980432d52caf"
+  },
+  "pool": "0x88e6a0c2ddd26feeb64f039a2c41296fcb3f5640",
+  "period_utc": [
+    "2024-09-01",
+    "2024-10-01 (exclusive)"
+  ],
+  "raw_swaps": 134394,
+  "retained_prices": 134381,
+  "transitions": 134380,
+  "missing_fits": 805,
+  "lrf_zero_fee": 81213,
+  "epochs_by_eta_down": {
+    "0": 55,
+    "5": 31,
+    "10": 21,
+    "15": 13,
+    "20": 9,
+    "25": 11,
+    "30": 11,
+    "35": 4,
+    "40": 4
+  },
+  "pool_fee_from_raw_usdc": 2089552.1,
+  "pool_fee_from_saved_fit_usdc": 2036533.98,
+  "replayed_uniform_lp_fees_usdc": 113446.33,
+  "replayed_uniform_principal_usdc": 738138.05,
+  "replayed_gas_usdc": 18919.6,
+  "exported_gas_usdc": 18704.04,
+  "exported_ensemble_lp_fees_usdc": 139354.57,
+  "max_abs_row_difference_usdc": {
+    "uniform_principal": 9.999435860663652e-05,
+    "uniform_fees": 1.0115059012605343e-08
+  }
+}

@@ -1,0 +1,23 @@
+[project]
+name = "defi-tau-reset"
+version = "0.1.0"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+  "fractal-defi==1.4.0",
+  "matplotlib>=3.10,<4",
+  "numpy>=2,<3",
+  "scipy>=1.15,<2",
+]
+
+[project.optional-dependencies]
+paper = [
+    "openpyxl==3.1.5",
+]
+author-models = [
+    "catboost==1.2.8",
+    "jax==0.4.38",
+    "keras==3.12.0",
+]
+
+[tool.uv]
+package = false

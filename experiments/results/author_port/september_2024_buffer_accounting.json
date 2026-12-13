@@ -1,0 +1,72 @@
+{
+  "start": "2024-09-01",
+  "end_exclusive": "2024-10-01",
+  "weights": "uniform",
+  "initial_wealth": 1000000,
+  "swap_observations": 134381,
+  "missing_fits": 805,
+  "buy_hold_100_weth": 1035468.9952090356,
+  "buy_hold_50_50": 1017734.497604518,
+  "inputs_sha256": {
+    "fits": "601a30da053cff7e5bd42fdd9c35b0d912af2755206a03467cedd3e293cd004b",
+    "export": "54b28626aedd6f43af30ec00064fbd94d0f1c64e12ed3fbb43c3980432d52caf"
+  },
+  "scenarios": {
+    "0": {
+      "resets": 54,
+      "reinvest": false,
+      "original": {
+        "terminal": 851584.3842600195,
+        "pnl": -148415.61573998048,
+        "fees": 113446.33488805126,
+        "gas": 18919.595491099455
+      },
+      "mark_all": {
+        "terminal": 822743.9065351357,
+        "pnl": -177256.0934648643,
+        "fees": 111423.10363456685,
+        "gas": 18919.595491099455
+      }
+    },
+    "35": {
+      "resets": 3,
+      "reinvest": true,
+      "original": {
+        "terminal": 1101457.8563906236,
+        "pnl": 101457.85639062361,
+        "fees": 37008.21077184145,
+        "gas": 1480.5726675095077
+      },
+      "mark_all": {
+        "terminal": 1023396.4882423499,
+        "pnl": 23396.488242349937,
+        "fees": 35130.83097292022,
+        "gas": 1480.5726675095077
+      }
+    }
+  },
+  "author_commit": "69a5b753cb5c36cdb3a71807e27172a3b03b0608",
+  "notebook_source_audit": {
+    "checked": 17,
+    "branches_leaving_capital_unchanged_on_missing_fit": 17
+  },
+  "archived_tau5_profile_counts": {
+    "USDC_ETH_005": {
+      "steps": 134380,
+      "missing": 805
+    },
+    "USDC_ETH_03": {
+      "steps": 8395,
+      "missing": 23
+    },
+    "USDC_USDT_001": {
+      "steps": 26752,
+      "missing": 531
+    },
+    "WBTC_ETH_03": {
+      "steps": 3228,
+      "missing": 201
+    }
+  },
+  "diagnostic": "Only WETH/USDC 0.05% returns were recalculated. Evaluate with the same author input and gas, giving previously missing fits the existing zero-fee branch (mu=-3), which still marks inventory."
+}
